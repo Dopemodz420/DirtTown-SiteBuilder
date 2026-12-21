@@ -1,0 +1,7 @@
+{
+  "version": "1.2.1",
+  "url": "https://github.com/Dopemodz420/DirtTown-SiteBuilder/releases/tag/v1.2.1",
+  "installer": "https://github.com/Dopemodz420/DirtTown-SiteBuilder/releases/download/v1.2.1/DirtTownSiteBuilder-Setup-1.2.1.exe",
+  "notes": "Site Builder 1.2.1: updated for Dirt Town 0.2.0 (build 8bc760ee0dcf). Road mix now writes gravel paint rows (the game removed the separate roadmix material), and old sites with roadmix load as gravel. Adds the automatic update popup and silent installer.",
+  "mandatory": false
+}
