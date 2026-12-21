@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/Dopemodz420/DirtTown-SiteBuilder/releases/tag/v1.2.1",
-  "installer": "https://github.com/Dopemodz420/DirtTown-SiteBuilder/releases/download/v1.2.1/DirtTownSiteBuilder-Setup-1.2.1.exe",
-  "notes": "Site Builder 1.2.1: updated for Dirt Town 0.2.0 (build 8bc760ee0dcf). Road mix now writes gravel paint rows (the game removed the separate roadmix material), and old sites with roadmix load as gravel. Adds the automatic update popup and silent installer.",
+  "version": "1.2.2",
+  "url": "https://github.com/Dopemodz420/DirtTown-SiteBuilder/releases/tag/v1.2.2",
+  "installer": "https://github.com/Dopemodz420/DirtTown-SiteBuilder/releases/download/v1.2.2/DirtTownSiteBuilder-Setup-1.2.2.exe",
+  "notes": "Auto paint ground fix: now finds dry dirt ground (tracks, clearings and patches), dark wet mud holes, and gray asphalt/concrete on any map. Dark green trees and olive forest floor stay out.",
   "mandatory": false
 }
